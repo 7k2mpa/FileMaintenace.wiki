@@ -18,7 +18,7 @@ If you would confirm all actions , remove -NoAction option.
 `PS D:\FileMaintenace> .\FileMaintenance.ps1 -TargetFolder D:\TEST -Action Delete`
 
 Next learn how to select files in folders.
--Days and -RegularExpression option are useful.  
+-Days and -RegularExpression options are useful.  
 -Days option select files which match number of days elapsed.  
 -RegularExpression option select files which match Regular Expression. In the sample it means "files ends with .txt extionsion" 
 
