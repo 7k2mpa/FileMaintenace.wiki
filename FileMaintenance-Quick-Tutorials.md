@@ -13,13 +13,13 @@ You get a list of files in the folder.
 Learn how to use -Action option. With -NoAction option you can test option usage safely.  
 With -NoAction option all actions such as Delete , Copy etc. would be 'Warning' in the log.
 
-    
+    PS D:\FileMaintenace> .\FileMaintenance.ps1 -TargetFolder D:\TEST -Action Copy -MoveToFolder .\OldLogs  -NoAction    
     PS D:\FileMaintenace> .\FileMaintenance.ps1 -TargetFolder D:\TEST -Action Delete -NoAction
     
 
 If you would confirm all actions , remove -NoAction option.
 
-    
+      
     PS D:\FileMaintenace> .\FileMaintenance.ps1 -TargetFolder D:\TEST -Action Delete
     
 
