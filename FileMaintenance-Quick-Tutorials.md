@@ -27,7 +27,7 @@ Next learn how to select files in folders.
 Try complex action with multi action -PreAction and -Action.  
 -PreAction option manage file to compress or archive or add time stamp to filename.
 This sample have 2 actions.  
-At -PreAction option , 'alert.log' is compressed and added time stamp. New File 'alert_20YYMMDD_HHMMSS.log.zip' is created and placed in 'D:\OLD'  
+At -PreAction option , 'alert.log' is compressed and added time stamp. New File like 'alert_YYYYMMDD_HHMMSS.log.zip' is created and placed in 'D:\OLD'  
 Only -PreAction option accept multi arguments , such as 'Compress,AddTimeStamp' , 'AddTimeStamp,MoveNewFile'  
 At -Action option , original 'alert.log' is null cleared.
 
