@@ -2,6 +2,13 @@
 
 ## FileMaintenance.ps1
 
+Place FileMaintenance.ps1 and CommonFunctions.ps1 in same folder.
+Powershell 5.0 or later is required.If you would run the scripts on the Windows Server 2008 or 2008R2  , install WMF(Windows Management Framework)5.0 or later.
+
+https://docs.microsoft.com/ja-jp/powershell/scripting/install/installing-windows-powershell?view=powershell-7#upgrading-existing-windows-powershell
+
+
+
 At first , execute and select dummy folder for tutorials.
 
     
