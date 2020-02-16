@@ -1,5 +1,5 @@
 # FileMaintenace Manual
 
 ## Quick Tutorials
-
-### [FileMaintenance.ps1](https://github.com/7k2mpa/FileMaintenace/wiki/FileMaintenance-Quick-Tutorials#filemaintenanceps1)
+ 
+-[FileMaintenance.ps1](https://github.com/7k2mpa/FileMaintenace/wiki/FileMaintenance-Quick-Tutorials#filemaintenanceps1)
