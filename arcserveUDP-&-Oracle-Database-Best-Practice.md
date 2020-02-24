@@ -12,7 +12,7 @@
 
 |Event|JobScheduler Setting|arcserve setting|arcserve exec script|
 |----|----|----|----|
-|Check BackUp Flag|CheckFlag.ps1|none|none|
+|Check BackUpDB.flg|CheckFlag.ps1|none|none|
 |Change To BackUp Mode|OracleDB2BackUpMode.ps1|none|none|
 |Start arcserve UDP BackUp|arcserveUDPBackUp.ps1|none|none|
 |in arcserve UDP|none|Before backup|none|
@@ -21,7 +21,7 @@
 |Change To Normal Mode|OracleDB2NormalMode.ps1|none|none|
 |Delete archive log|OracleDeleteArchive.log|none|none|
 |Delete Old Log|FileMaintenance.ps1|none|none|
-|finish arcserveUDP|none|after backup|end_arcserve.bat|
+|finish arcserveUDP<BR>Delete BackupDB.flg&end_snapshot.flg|none|after backup|end_arcserve.bat|
 
 Sample file path
 ```
