@@ -13,14 +13,11 @@ end_arcserve.bat
 
 With job scheduler such as JP1 AJS , Systemwalker , use these scripts
 
-Before backup
-none
-
-After Snap shot
-end_snapshot.bat
-
-after backup
-end_arcserve.bat
+|arcserve setting|script|
+|----|----|
+|Before backup|none|
+|After Snap shot|end_snapshot.bat|
+|after backup|end_arcserve.bat|
 
 Sample file path
 ```
