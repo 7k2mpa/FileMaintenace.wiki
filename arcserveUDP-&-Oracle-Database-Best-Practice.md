@@ -24,22 +24,14 @@ end_arcserve.bat
 
 Sample file path
 ```
-D:\Scripts\Infra\pre_arcserve.bat
-D:\Scripts\Infra\post_arcserve.bat
-D:\Scripts\Infra\end_arcserve.bat
-D:\Scripts\Infra\end_snapshot.bat
-D:\Scripts\Infra\FileMaintenance.ps1
-D:\Scripts\Infra\CommonFunctions.ps1
-D:\Scripts\Infra\CheckFlag.ps1
-D:\Scripts\Infra\OracleDB2NormalMode.ps1
-D:\Scripts\Infra\OracleDB2BackUpMode.ps1
-D:\Scripts\Infra\StartService.ps1
-D:\Scripts\Infra\Wrapper.ps1
-D:\Scripts\Infra\LoopWrapper.ps1
-D:\Scripts\Infra\lock\BkupDB.flg
-D:\Scripts\Infra\lock\EndSnapshot.flg
-D:\Scripts\Infra\SQL\SQLs.ps1
-D:\Scripts\Infra\SQL\DeleteArchivelog.rman
-D:\Scripts\Infra\Logs\SQL.log
-D:\Scripts\Infra\Logs\RMAN.log
+D:\Scripts\Infra\shell\ps1 and bat files
+
+D:\Scripts\Infra\lock\Flag files
+
+D:\Scripts\Infra\config\command.txt and loopwrapper.txt
+
+D:\Scripts\Infra\SQL\SQLs.ps1 and DeleteArchivelog.rman
+
+D:\Scripts\Infra\Logs\SQL.log and RMAN.log
+D:\Scripts\Infra\Bk_Logs\old log file
 ```
