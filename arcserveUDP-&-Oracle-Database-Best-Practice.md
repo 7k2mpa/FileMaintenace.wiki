@@ -1,6 +1,6 @@
-arcserveUDP & Oracle Database Best Practice
+# arcserveUDP & Oracle Database Best Practice
 
-With job scheduler in arcserveUDP , use these scripts
+## With job scheduler in arcserveUDP , use these scripts
 
 |arcserve setting|script|
 |----|----|
@@ -8,7 +8,7 @@ With job scheduler in arcserveUDP , use these scripts
 |After Snap shot|post_arcserve.bat|
 |after backup|end_arcserve.bat|
 
-With job scheduler such as JP1 AJS , Systemwalker , use these scripts
+## With job scheduler such as JP1 AJS , Systemwalker , use these scripts
 
 |arcserve setting|script|
 |----|----|
