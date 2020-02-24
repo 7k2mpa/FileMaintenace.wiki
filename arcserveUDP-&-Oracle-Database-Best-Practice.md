@@ -10,11 +10,18 @@
 
 ## With job scheduler such as JP1 AJS , Systemwalker , use these scripts
 
-|arcserve setting|script|
-|----|----|
-|Before backup|none|
-|After Snap shot|end_snapshot.bat|
-|after backup|end_arcserve.bat|
+|Event|JobScheduler Setting|arcserve setting|arcserve exec script|
+|----|----|----|----|
+|Check BackUp Flag|CheckFlag.ps1|none|none|
+|Change To BackUp Mode|OracleDB2BackUpMode.ps1|none|none|
+|Start arcserve UDP BackUp|arcserveUDPBackUp.ps1|none|none|
+|in arcserve UDP|none|Before backup|none|
+|finish snapshot<BR>make end_snapshot.flg|none|After Snap shot|end_snapshot.bat|
+|Waiting for end_snapshot.flg|Job Scheduler's task|none|
+|Change To Normal Mode|OracleDB2NormalMode.ps1|none|none|
+|Delete archive log|OracleDeleteArchive.log|none|none|
+|Delete Old Log|FileMaintenance.ps1|none|none|
+|finish arcserveUDP|none|after backup|end_arcserve.bat|
 
 Sample file path
 ```
