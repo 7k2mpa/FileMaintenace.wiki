@@ -18,7 +18,7 @@
 
 |Event|JobScheduler Setting|arcserve setting|arcserve exec script|
 |----|----|----|----|
-|Check BackUpDB.flg|CheckFlag.ps1|none|none|
+|Check BackUpDB.flg<br>make BkupDB.flg|CheckFlag.ps1|none|none|
 |Change To BackUp Mode|OracleDB2BackUpMode.ps1|none|none|
 |[arcserveUDP]Start arcserveUDP_BackUp|arcserveUDPBackUp.ps1|none|none|
 |[arcserveUDP]|none|Before backup|none|
