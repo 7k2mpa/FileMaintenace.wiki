@@ -1,4 +1,4 @@
-s# Quick Tutorials
+# Quick Tutorials
 
 ## FileMaintenance.ps1
 
