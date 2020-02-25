@@ -8,7 +8,7 @@
 |----|----|
 |Before backup|pre_arcserve.bat|
 |After Snap shot|post_arcserve.bat|
-|after backup|end_arcserve.bat|<>BR><BR>
+|after backup|end_arcserve.bat|
 
 ### With job scheduler such as JP1 AJS , Systemwalker
 
