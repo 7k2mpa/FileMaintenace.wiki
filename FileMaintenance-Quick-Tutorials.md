@@ -56,3 +56,7 @@ PS D:\FileMaintenace> .\FileMaintenance.ps1 -TargetFolder D:\TEST -PreAction Add
 FileMaintenance.ps1 has 3 action sections (-PreAction , -Action , -PostAction)
 And you can make complex file management. 
 
+## Wrapper.ps1
+If you would make FileMaintenance.ps1 to execute many times , use Wrapper.ps1.
+
+ 
