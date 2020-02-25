@@ -10,6 +10,8 @@
 
 ## With job scheduler such as JP1 AJS , Systemwalker , use these scripts
 
+![JP1 Job](https://github.com/7k2mpa/FileMaintenace/blob/master/docs/pict/20200225_1.PNG)
+
 |Event|JobScheduler Setting|arcserve setting|arcserve exec script|
 |----|----|----|----|
 |Check BackUpDB.flg|CheckFlag.ps1|none|none|
