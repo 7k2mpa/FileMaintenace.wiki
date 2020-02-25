@@ -10,6 +10,7 @@
 |After Snap shot|post_arcserve.bat|
 |after backup|end_arcserve.bat|
 　　
+  
 ### With job scheduler such as JP1 AJS , Systemwalker
 
 ![JP1 Job](https://github.com/7k2mpa/FileMaintenace/blob/master/docs/pict/20200225_1.PNG)
