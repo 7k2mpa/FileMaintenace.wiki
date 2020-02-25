@@ -2,7 +2,7 @@
 
 ### With job scheduler in arcserveUDP
 
-![arcserveUDP setting](https://github.com/7k2mpa/FileMaintenace/wiki/images/pict/20200225_2.PNG)
+![arcserveUDP setting](https://github.com/7k2mpa/FileMaintenace/wiki/images/20200225_2.PNG)
 
 |arcserve setting|script|
 |----|----|
