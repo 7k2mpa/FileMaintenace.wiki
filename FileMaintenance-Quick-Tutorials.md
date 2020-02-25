@@ -1,4 +1,4 @@
-# Quick Tutorials
+s# Quick Tutorials
 
 ## FileMaintenance.ps1
 
@@ -53,6 +53,6 @@ IF middleware output log in same filename continuously , use this combined actio
 PS D:\FileMaintenace> .\FileMaintenance.ps1 -TargetFolder D:\TEST -PreAction AddTimeStamp,Compress,MoveNewFile -MoveToFolder D:\OLD -Action NullClear -RegularExpression '^alert\.log$'
 ```
 
-FileMaintenance.ps1 has 3 action section (-PreAction , -Action , -PostAction)
+FileMaintenance.ps1 has 3 action sections (-PreAction , -Action , -PostAction)
 And you can make complex file management. 
 
