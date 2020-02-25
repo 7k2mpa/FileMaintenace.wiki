@@ -12,9 +12,9 @@
 
 ### With job scheduler such as JP1 AJS , Systemwalker
 
-![JP1 Job](https://github.com/7k2mpa/FileMaintenace/blob/master/docs/pict/20200225_1.PNG)
+![JP1 Job](https://github.com/7k2mpa/FileMaintenace/wiki/images/20200225_1.PNG)
 
-![arcserveUDP setting](https://github.com/7k2mpa/FileMaintenace/blob/master/docs/pict/20200225_3.PNG)
+![arcserveUDP setting](https://github.com/7k2mpa/FileMaintenace/wiki/images/20200225_3.PNG)
 
 |Event|JobScheduler Setting|arcserve setting|arcserve exec script|
 |----|----|----|----|
