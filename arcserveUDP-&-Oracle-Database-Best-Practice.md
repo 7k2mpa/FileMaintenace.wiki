@@ -6,9 +6,11 @@
 
 |arcserve setting|script|
 |----|----|
-|Before backup|pre_arcserve.bat|
-|After Snap shot|post_arcserve.bat|
-|after backup|end_arcserve.bat|
+|Run a command before a backup is started|pre_arcserve.bat|
+|Run a command after a snapshot is taken|post_arcserve.bat|
+|Run a command after a backup is completed|end_arcserve.bat|
+
+And mark [Run a command even when the job fails]
 
 ### With job scheduler such as JP1 AJS , Systemwalker
 
