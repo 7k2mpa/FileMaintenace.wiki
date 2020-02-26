@@ -22,9 +22,9 @@ And mark [Run a command even when the job fails]
 |----|----|----|----|
 |Check BackUpDB.flg<br>make BkupDB.flg|CheckFlag.ps1|none|none|
 |Change To BackUp Mode|OracleDB2BackUpMode.ps1|none|none|
-|[arcserveUDP]Start arcserveUDP_BackUp|arcserveUDPBackUp.ps1|none|none|
+|[arcserveUDP]BackUp is started|arcserveUDPBackUp.ps1|none|none|
 |[arcserveUDP]|none|Run a command before a backup is started|none|
-|[arcserveUDP]finish snapshot<BR>make end_snapshot.flg|none|Run a command after a snapshot is taken|end_snapshot.bat|
+|[arcserveUDP]snapshot is taken<BR>make end_snapshot.flg|none|Run a command after a snapshot is taken|end_snapshot.bat|
 |Waiting for finishing VMwareSnapshot(existing end_snapshot.flg)|Waiting for end_snapshot.flg existing|none|
 |Change To Normal Mode|OracleDB2NormalMode.ps1|none|none|
 |Delete archive log|OracleDeleteArchive.log|none|none|
