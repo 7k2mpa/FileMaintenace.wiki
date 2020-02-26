@@ -23,13 +23,13 @@ And mark [Run a command even when the job fails]
 |Check BackUpDB.flg<br>make BkupDB.flg|CheckFlag.ps1|none|none|
 |Change To BackUp Mode|OracleDB2BackUpMode.ps1|none|none|
 |[arcserveUDP]Start arcserveUDP_BackUp|arcserveUDPBackUp.ps1|none|none|
-|[arcserveUDP]|none|Before backup|none|
-|[arcserveUDP]finish snapshot<BR>make end_snapshot.flg|none|After Snap shot|end_snapshot.bat|
+|[arcserveUDP]|none|Run a command before a backup is started|none|
+|[arcserveUDP]finish snapshot<BR>make end_snapshot.flg|none|Run a command after a snapshot is taken|end_snapshot.bat|
 |Waiting for finishing VMwareSnapshot(existing end_snapshot.flg)|Job Scheduler's task|none|
 |Change To Normal Mode|OracleDB2NormalMode.ps1|none|none|
 |Delete archive log|OracleDeleteArchive.log|none|none|
 |Delete Old Log|FileMaintenance.ps1|none|none|
-|[arcserveUDP]End arcserveUDP|none|After complete backup|end_arcserve.bat|
+|[arcserveUDP]End arcserveUDP|none|Run a command after a backup is completed|end_arcserve.bat|
 |finish arcserveUDP<BR>Delete BackupDB.flg&end_snapshot.flg|none|after backup|end_arcserve.bat|
 
 ### Sample file path
