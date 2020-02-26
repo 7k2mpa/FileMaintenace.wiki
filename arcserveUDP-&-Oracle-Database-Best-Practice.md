@@ -29,7 +29,7 @@ And mark [Run a command even when the job fails]
 |Change To Normal Mode|OracleDB2NormalMode.ps1|none|none|
 |Delete archive log|OracleDeleteArchive.log|none|none|
 |Delete Old Log|FileMaintenance.ps1|none|none|
-|[arcserveUDP]End arcserveUDP<BR>finish arcserveUDP<BR>Delete BackupDB.flg&end_snapshot.flg|none|Run a command after a backup is completed|end_arcserve.bat|
+|[arcserveUDP]finish backup job and arcserveUDP Delete BackupDB.flg&end_snapshot.flg|none|Run a command after a backup is completed|end_arcserve.bat|
 |[crash the backup job and remain .flg files]Waiting for .flg Deleted|Waiting for end_snapshot.flg is deleted in planed elapsed time|none|none|
 |[Recovery]Change To Normal Mode|OracleDB2NormalMode.ps1|none|none|
 |[Recovery]Delete BackupDB.flg&end_snapshot.flg|end_arcserve.bat|none|none|
