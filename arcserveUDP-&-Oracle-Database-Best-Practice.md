@@ -32,6 +32,8 @@ And mark [Run a command even when the job fails]
 |[arcserveUDP]End arcserveUDP|none|Run a command after a backup is completed|end_arcserve.bat|
 |finish arcserveUDP<BR>Delete BackupDB.flg&end_snapshot.flg|none|after backup|end_arcserve.bat|
 
+And mark [Run a command even when the job fails]
+
 ### Sample file path
 ```
 D:\Scripts\Infra\shell\ps1 and bat files
