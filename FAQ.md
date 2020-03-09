@@ -1,6 +1,6 @@
 ### With -PreAction Compress and MoveNewFile and -override options, can not process path with bracket [
 #### Symptom
-With override option and the file already existed, compress a file, and get error while processing with
+With override option and the file already existed, compress a file, and get error blow lines while processing.
 
 
 `    + CategoryInfo          : InvalidArgument: (C:\TEST\A[:String) [Compress-Archive]、InvalidOperationException`
@@ -8,7 +8,7 @@ With override option and the file already existed, compress a file, and get erro
 
 #### Background
 Powershell handles asterisk* , question? and bracket[] as wildcard.
-Almost cmdlets have -LiteralPath option for handling characters literally but Compress-Archive cmdlet dose not have a Literal option for the destination path. Although with escape character backquote` , can not process the destination path literally.
+Almost cmdlets have -LiteralPath option for processing characters literally but Compress-Archive cmdlet dose not have a Literal option for the destination path. Although with escape character backquote` , can not process the destination path literally.
 
 #### Solutions
 Use 7z compress option.
