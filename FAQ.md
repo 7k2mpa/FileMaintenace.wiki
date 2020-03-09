@@ -1,6 +1,27 @@
+### With -PreAction archive option, can not process the path including a bracket character[
+#### Symptom
+With -PreAction archive option and the archived file already existed, archive files and add a file to the file archived, and get an error message blow lines while processing.
+
+`発生場所 C:\WINDOWS\system32\WindowsPowerShell\v1.0\Modules\Microsoft.PowerShell.Archive\Microsoft.PowerShell.Archive.psm1:142 文字:16`
+`+             if($item.Attributes.ToString().Contains("ReadOnly"))`
+`+                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~`
+    `+ CategoryInfo          : InvalidOperation: (:) []、RuntimeException`
+    `+ FullyQualifiedErrorId : InvokeMethodOnNull`
+
+#### Background
+Powershell processes asterisk* , question? and bracket[] as a wildcard.
+Almost cmdlets have -LiteralPath option for processing characters literally but Compress-Archive cmdlet dose not have a Literal option for the destination path. It is a feature, not a bug.  
+Although with escape character backquote` , can not process the destination path literally.
+
+#### Solutions
+Use 7z compress option.  
+-PreAction Archive,7z or -PreAction Archive,7zZip  
+7z can process bracket[] characters literally. 
+
+
 ### With -PreAction Compress and MoveNewFile and -override options, can not process the path including a bracket character[
 #### Symptom
-With -OverRide option and the file already existed, compress a file and override the file existed already, and get error blow lines while processing.
+With -OverRide option and the file already existed, compress a file and override the file existed already, and get an error message blow lines while processing.
 
 
 `    + CategoryInfo          : InvalidArgument: (C:\TEST\A[:String) [Compress-Archive]、InvalidOperationException`
