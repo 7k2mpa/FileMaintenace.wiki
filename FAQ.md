@@ -1,6 +1,6 @@
 ### With -PreAction Compress and MoveNewFile and -override options, can not process path with bracket [
 #### Symptom
-With override option and the file already existed, compress a file, and get error blow lines while processing.
+With -OverRide option and the file already existed, compress a file, and get error blow lines while processing.
 
 
 `    + CategoryInfo          : InvalidArgument: (C:\TEST\A[:String) [Compress-Archive]、InvalidOperationException`
