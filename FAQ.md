@@ -1,4 +1,4 @@
-### With -PreAction Compress and MoveNewFile and -override options, can not process path with bracket [
+### With -PreAction Compress and MoveNewFile and -override options, can not process the path including a bracket character[
 #### Symptom
 With -OverRide option and the file already existed, compress a file and override the file existed already, and get error blow lines while processing.
 
