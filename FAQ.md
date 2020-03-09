@@ -8,7 +8,8 @@ With -OverRide option and the file already existed, compress a file and override
 
 #### Background
 Powershell handles asterisk* , question? and bracket[] as wildcard.
-Almost cmdlets have -LiteralPath option for processing characters literally but Compress-Archive cmdlet dose not have a Literal option for the destination path. Although with escape character backquote` , can not process the destination path literally.
+Almost cmdlets have -LiteralPath option for processing characters literally but Compress-Archive cmdlet dose not have a Literal option for the destination path.　It is a feature, not a bug.  
+Although with escape character backquote` , can not process the destination path literally.
 
 #### Solutions
 Use 7z compress option.  
