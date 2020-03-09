@@ -11,7 +11,7 @@ With Hitachi JP1 Automatic Job Scheduler, you get error return code and get mess
 #### Background
 Powershell includes both 64bit(x64) and 32bit(x86) application. But Hitachi JP1 AJS is a 32bit(x86) application.  
 Therefore you start ChangeIISstate.ps1 from Hitachi JP1 AJS, ChangeIISstate.ps1 runs on 32bit.  
-IIS(Internet Information Server) is a 64bit application, and you can not use cmdlet such as Get-WebSeite on 32bit powershell.
+IIS(Internet Information Server) is a 64bit application, and you can not use cmdlet such as Get-WebSeite on 32bit powershell in the script.
 
 #### Solution
 Start 64bit powershell from 32bit application explicitly.  
