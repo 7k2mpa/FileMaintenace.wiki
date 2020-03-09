@@ -1,4 +1,6 @@
 ### With -PreAction archive option, can not process the path including a bracket character[
+#### Product
+FileMaintenance.ps1
 #### Symptom
 With -PreAction archive option and the archived file already existed, archive files and add a file to the file archived, and get an error message blow lines while processing.
 
@@ -20,6 +22,8 @@ Use 7z compress option.
 
 
 ### With -PreAction Compress and MoveNewFile and -override options, can not process the path including a bracket character[
+#### Product
+FileMaintenance.ps1
 #### Symptom
 With -OverRide option and the file already existed, compress a file and override the file existed already, and get an error message blow lines while processing.
 
@@ -38,6 +42,8 @@ Use 7z compress option.
 7z can process bracket[] characters literally. 
 
 ### Although I can start ChangeIISstate.ps1 and complete successfully on powershell and ISE window, I can not with Hitachi JP1 Automatic Job Scheduler.
+#### Product
+ChangeIISstate.ps1
 #### Symptom
 ChangeIISstate.ps1
 With Hitachi JP1 Automatic Job Scheduler, you get error return code and get message blow lines in stdout.  
