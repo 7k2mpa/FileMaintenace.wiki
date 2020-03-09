@@ -1,4 +1,13 @@
-### Although I can start ChangeIISstate.ps1 on powershell and ISE window, I can not with Hitachi JP1 Automatic Job Scheduler.
+### Although I can start ChangeIISstate.ps1 and complete successfully on powershell and ISE window, I can not with Hitachi JP1 Automatic Job Scheduler.
+#### Symptom
+With Hitachi JP1 Automatic Job Scheduler, you get error return code and get message blow lines in stdout.  
+
+`get-website <<<<`
+  
+    `CategoryInfo : NotSpecified: (:) [Get-Website], COMException`
+    `FullyQualifiedErrorId :`
+
+
 #### Background
 Powershell includes both 64bit(x64) and 32bit(x86) application. But Hitachi JP1 AJS is a 32bit(x86) application.  
 Therefore you start ChangeIISstate.ps1 from Hitachi JP1 AJS, ChangeIISstate.ps1 runs on 32bit.  
