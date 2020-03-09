@@ -11,5 +11,5 @@ On a JP1 AJS job definition , set [実行ファイル名(Execute Application):C:
 [パラメータ(Parameter):-Command ".\ChangeIISstate.ps1 -Site SSL -TargetState Running ;exit $LASTEXITCODE" 2>&1] ,
 [ワークパス(current directory):D:\Infra\Scripts\shell]
 
-![JP1 AJS](./Images/ZUZ07211.GIF)
+![JP1 AJS](https://github.com/7k2mpa/FileMaintenace/wiki/images/ZUZ07211.GIF)
 
