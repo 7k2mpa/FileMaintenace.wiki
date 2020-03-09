@@ -6,7 +6,7 @@ IIS(Internet Information Server) is a 64bit application, and you can not use cmd
 
 ###### Solution
 Start 64bit powershell from 32bit application explicitly.  
-Start powershell with path [C:\Windows\Sysnative\WindowsPowerShell\v1.0\powershell.exe] instead of [powershell.exe]
+Start powershell with path [C:\Windows\Sysnative\WindowsPowerShell\v1.0\powershell.exe] instead of [powershell.exe]  
 On a JP1 AJS job definition , set  
 [実行ファイル名(Execute Application):C:\Windows\Sysnative\WindowsPowerShell\v1.0\powershell.exe] ,  
 [パラメータ(Parameter):-Command ".\ChangeIISstate.ps1 -Site SSL -TargetState Running ;exit $LASTEXITCODE" 2>&1] ,  
