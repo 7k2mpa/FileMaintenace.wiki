@@ -1,5 +1,23 @@
+### With -PreAction Compress and MoveNewFile and -override, can not handling path with bracket [
+#### Symptom
+With override option and the file already existed, compress a file, and get error while processing with
+
+
+`    + CategoryInfo          : InvalidArgument: (C:\TEST\A[:String) [Compress-Archive]、InvalidOperationException`
+    `+ FullyQualifiedErrorId : ArchiveCmdletPathNotFound,Compress-Archive`
+
+#### Background
+Powershell handles asterisk* , question? and bracket[] as wildcard.
+Almost cmdlets have -LiteralPath option for handling characters literally but Compress-Archive cmdlet dose not have a Literal option for the destination path. Although with escape character backquote` , can not process the destination path literally.
+
+#### Solutions
+Use 7z compress option.
+-PreAction Compress,7z or -PreAction Compress,7zZip
+7z can handle bracket[] characters literally. 
+
 ### Although I can start ChangeIISstate.ps1 and complete successfully on powershell and ISE window, I can not with Hitachi JP1 Automatic Job Scheduler.
 #### Symptom
+ChangeIISstate.ps1
 With Hitachi JP1 Automatic Job Scheduler, you get error return code and get message blow lines in stdout.  
 
 `get-website <<<<`
