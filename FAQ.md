@@ -49,7 +49,7 @@ All powershell scripts on ~Windows Server 2012R2
 #### Background
 Powershell includes both 64bit(x64) and 32bit(x86) application. But Hitachi JP1 AJS is a 32bit(x86) application.  
 Powershell console and ISE run on 64bit by default.
-Therefore you start Powershell scripts from a Hitachi JP1 AJS'job, the scripts run on 32bit Powershell without setting execute policy. 
+Therefore you start Powershell scripts from a Hitachi JP1 AJS's job, the scripts run on 32bit Powershell without setting execute policy. 
 
 #### Solutions
 1. Set execute policy for 32bit Powershell.
