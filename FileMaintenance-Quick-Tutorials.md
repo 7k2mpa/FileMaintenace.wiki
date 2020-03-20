@@ -3,7 +3,7 @@
 ## FileMaintenance.ps1
 
 ### Preparation
-Place FileMaintenance.ps1 and CommonFunctions.ps1 in same folder. 
+Place FileMaintenance.ps1 and CommonFunctions.ps1 in the same folder that you want. 
 Powershell 5.0 or later is required. If you would run the scripts on the Windows Server 2008 , 2008R2 , 2012 ,2012R2 , install WMF(Windows Management Framework)5.0 or later. 
 
 https://docs.microsoft.com/ja-jp/powershell/scripting/install/installing-windows-powershell?view=powershell-7#upgrading-existing-windows-powershell
@@ -17,21 +17,21 @@ PS D:\FileMaintenace> .\FileMaintenance.ps1 -TargetFolder D:\TEST
 
 You get a list of files in the folder.  
 
-Learn how to use -Action option. With -NoAction option you can test option usage safely.  
-With -NoAction option all actions such as Delete , Copy etc. would be 'Warning' in the log.
+Learn how to use -Action option. With -WhatIf option you can test option usage safely.  
+With -WhatIf option all actions such as Delete , Copy etc, would be 'WhatIf' in the log.
 
 ```
-PS D:\FileMaintenace> .\FileMaintenance.ps1 -TargetFolder D:\TEST -Action Copy -MoveToFolder .\OldLogs  -NoAction    
-PS D:\FileMaintenace> .\FileMaintenance.ps1 -TargetFolder D:\TEST -Action Delete -NoAction
+PS D:\FileMaintenace> .\FileMaintenance.ps1 -TargetFolder D:\TEST -Action Copy -MoveToFolder .\OldLogs  -WhatIf  
+PS D:\FileMaintenace> .\FileMaintenance.ps1 -TargetFolder D:\TEST -Action Delete -WhatIf
 ```
 
-If you would confirm all actions , remove -NoAction option.
+If you would confirm all actions , remove -WhatIf option.
 
 ```
 PS D:\FileMaintenace> .\FileMaintenance.ps1 -TargetFolder D:\TEST -Action Delete
 ```
 
-Next learn how to select files in folders.
+Next learn how to select files in the folders.
 -Days and -RegularExpression options are useful.  
 -Days option select files which match number of days elapsed.  
 -RegularExpression option select files which match Regular Expression. In the sample it means "files ends with .txt extionsion" 
@@ -41,13 +41,15 @@ PS D:\FileMaintenace> .\FileMaintenance.ps1 -TargetFolder D:\TEST -Action Delete
 ```
 
 Try complex action with two action options -PreAction and -Action.  
--PreAction option manage file to compress or archive or add time stamp to filename.
 This sample have 2 actions.  
+
+-PreAction option manage file to compress or archive or add time stamp to filename.
 At -PreAction option , 'alert.log' is compressed and added time stamp. New File like 'alert_YYYYMMDD_HHMMSS.log.zip' is created and placed in 'D:\OLD'  
-Only -PreAction option accept multi arguments , such as 'Compress,AddTimeStamp' , 'AddTimeStamp,MoveNewFile'  
+Only -PreAction option accept multiple arguments , such as 'Compress,AddTimeStamp' , 'AddTimeStamp,MoveNewFile' 
+ 
 At -Action option , original 'alert.log' is null cleared.
 
-IF middleware output log in same filename continuously , use this combined actions.
+If middleware output log in same filename continuously , use this combined actions.
 
 ```
 PS D:\FileMaintenace> .\FileMaintenance.ps1 -TargetFolder D:\TEST -PreAction AddTimeStamp,Compress,MoveNewFile -MoveToFolder D:\OLD -Action NullClear -RegularExpression '^alert\.log$'
@@ -59,4 +61,11 @@ And you can make complex file management.
 ## Wrapper.ps1
 If you would make FileMaintenance.ps1 to execute many times , use Wrapper.ps1.
 
+At first, you make a command file 'command.txt' with an editor software.
+Write commands in the command file, and save it.
+Execute Wrapper.ps1 with specification command path and command file, you can manage multiple folders.
+
+```
+PS D:\Wrapper.ps1 -CommandPath .\FileMaintenace.ps1 -CommandFile .\command.txt
+```
  
