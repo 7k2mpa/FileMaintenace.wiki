@@ -33,7 +33,7 @@ PS D:\FileMaintenace> .\FileMaintenance.ps1 -TargetFolder D:\TEST -Action Delete
 ```
 
 Next learn how to select files in the folders.
--Days and -RegularExpression options are useful.  
+-Days and -RegularExpression options are useful creiteria.    
 -Days option select files which match number of days elapsed.  
 -RegularExpression option select files which match Regular Expression. In the sample it means "files ends with .txt extionsion" 
 
