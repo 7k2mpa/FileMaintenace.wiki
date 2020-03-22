@@ -25,7 +25,8 @@ PS D:\FileMaintenace> .\FileMaintenance.ps1 -TargetFolder D:\TEST -Action Copy -
 PS D:\FileMaintenace> .\FileMaintenance.ps1 -TargetFolder D:\TEST -Action Delete -WhatIf
 ```
 
-If you would confirm all actions , remove -WhatIf option.
+If you confirm all actions , remove -WhatIf option.
+Or you specify -Confirm option.
 
 ```
 PS D:\FileMaintenace> .\FileMaintenance.ps1 -TargetFolder D:\TEST -Action Delete
