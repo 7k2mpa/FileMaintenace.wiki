@@ -49,7 +49,7 @@ This sample have 2 actions.
 At -PreAction option , 'alert.log' is compressed and added time stamp. New File like 'alert_YYYYMMDD_HHMMSS.log.zip' is created and placed in 'D:\OLD'  
 Only -PreAction option accept multiple arguments , such as 'Compress,AddTimeStamp' , 'AddTimeStamp,MoveNewFile' 
  
--Action option make original 'alert.log' to clear null.
+-Action option makes original 'alert.log' to clear null.
 
 If middleware output log in same filename continuously , use this combined actions.
 
