@@ -32,8 +32,9 @@ Or you specify -Confirm option.
 PS D:\FileMaintenace> .\FileMaintenance.ps1 -TargetFolder D:\TEST -Action Delete
 ```
 
-Next learn how to select files in the folders.
+Next, learn how to select files in the folders.
 -Days and -RegularExpression options are useful creiteria.    
+
 -Days option select files which match number of days elapsed.  
 -RegularExpression option select files which match Regular Expression. In the sample it means "files ends with .txt extionsion" 
 
@@ -48,7 +49,7 @@ This sample have 2 actions.
 At -PreAction option , 'alert.log' is compressed and added time stamp. New File like 'alert_YYYYMMDD_HHMMSS.log.zip' is created and placed in 'D:\OLD'  
 Only -PreAction option accept multiple arguments , such as 'Compress,AddTimeStamp' , 'AddTimeStamp,MoveNewFile' 
  
-At -Action option , original 'alert.log' is null cleared.
+-Action option make original 'alert.log' to clear null.
 
 If middleware output log in same filename continuously , use this combined actions.
 
@@ -60,13 +61,18 @@ FileMaintenance.ps1 has 3 action sections (-PreAction , -Action , -PostAction)
 And you can make complex file management. 
 
 ## Wrapper.ps1
-If you would make FileMaintenance.ps1 to execute many times , use Wrapper.ps1.
+If you make FileMaintenance.ps1 to process multiple folders, use Wrapper.ps1.
 
 At first, you make a command file 'command.txt' with an editor software.
 Write commands in the command file, and save it.
 Execute Wrapper.ps1 with specification command path and command file, you can manage multiple folders.
 
 ```
+
+command.txt
+-TargetFolder D:\TEST -Action Delete -Days 3 -RegularExpression '\.txt$'
+-TargetFolder D:\TEST -PreAction AddTimeStamp,Compress,MoveNewFile -MoveToFolder D:\OLD -Action NullClear -RegularExpression '^alert\.log$'
+
 PS D:\Wrapper.ps1 -CommandPath .\FileMaintenace.ps1 -CommandFile .\command.txt
 ```
  
