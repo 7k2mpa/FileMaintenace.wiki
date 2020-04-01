@@ -12,7 +12,7 @@ https://docs.microsoft.com/ja-jp/powershell/scripting/install/installing-windows
 At first , execute and select dummy folder for tutorials.
 
 ```
-PS D:\FileMaintenace> .\FileMaintenance.ps1 -TargetFolder D:\TEST
+PS D:\FileMaintenace> .\FileMaintenance.ps1 -TargetFolder D:\TEST -verbose
 ```
 
 You get a list of files in the folder.  
