@@ -4,6 +4,9 @@
 
 ### Preparation
 Place FileMaintenance.ps1 and CommonFunctions.ps1 in the same folder that you want. 
+
+Execute 'kickme_first.bat' with administrator privilege, and new event source 'Infra' is registed in Windows EventLog.
+
 Powershell 5.0 or later is required. If you would run the scripts on the Windows Server 2008 , 2008R2 , 2012 ,2012R2 , install WMF(Windows Management Framework)5.0 or later. 
 
 https://docs.microsoft.com/ja-jp/powershell/scripting/install/installing-windows-powershell?view=powershell-7#upgrading-existing-windows-powershell
