@@ -7,21 +7,22 @@ Place FileMaintenance.ps1 and CommonFunctions.ps1 in the same folder that you wa
 
 Execute 'kickme_first.bat' with administrator privilege, and new event source 'Infra' is registed in Windows EventLog.
 
-Powershell 5.0 or later is required. If you would run the scripts on the Windows Server 2008 , 2008R2 , 2012 ,2012R2 , install WMF(Windows Management Framework)5.0 or later. 
+Powershell 5.0 or later is required. If you run the scripts on the Windows Server 2008 , 2008R2 , 2012 ,2012R2 , install WMF(Windows Management Framework)5.0 or later. 
 
 https://docs.microsoft.com/ja-jp/powershell/scripting/install/installing-windows-powershell?view=powershell-7#upgrading-existing-windows-powershell
   
 ### Quick Start
-At first , execute and select dummy folder for tutorials.
+At first execute and select dummy folder for tutorials, you will get a list of files in the folder.  
 
 ```
 PS D:\FileMaintenace> .\FileMaintenance.ps1 -TargetFolder D:\TEST -verbose
 ```
 
-You get a list of files in the folder.  
+Learn how to use -Action option. 
 
-Learn how to use -Action option. With -WhatIf option you can test option usage safely.  
-With -WhatIf option all actions such as Delete , Copy etc, would be 'WhatIf' in the log.
+At first you should add -WhatIf option.
+With -WhatIf option you could test option's usage safely.  
+With -WhatIf option all actions such as Delete or Copy etc, would be 'WhatIf' in the log.
 
 ```
 PS D:\FileMaintenace> .\FileMaintenance.ps1 -TargetFolder D:\TEST -Action Copy -MoveToFolder .\OldLogs  -WhatIf  
@@ -29,7 +30,6 @@ PS D:\FileMaintenace> .\FileMaintenance.ps1 -TargetFolder D:\TEST -Action Delete
 ```
 
 If you confirm all actions , remove -WhatIf option.
-Or you specify -Confirm option.
 
 ```
 PS D:\FileMaintenace> .\FileMaintenance.ps1 -TargetFolder D:\TEST -Action Delete
