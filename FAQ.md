@@ -1,7 +1,8 @@
-### Can I run the scripts on PowerShell 6.0 or later?
+### Can I run the scripts on PowerShell Core 6.0 or later?
 #### Answer
 Yes you can. 
 But 'Write-EventLog' cmdlet is removed from PowerShell 6.0 or later, thus you must specify -NoLog2EventLog option.
+
 And default character code of PowerShell 6.0 or later is UTF-8 (ShiftJIS ~Powershell 5.1 in Japanese enviroment) , thus you change character code of the scripts and specify -CommandFileEncode or other encode option to UTF-8. 
 
 ### With -PreAction archive option, can not process the path including a bracket character[
