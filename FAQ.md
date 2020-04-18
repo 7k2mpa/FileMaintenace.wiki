@@ -8,6 +8,8 @@ arcserve UDP can send e-mail error report of job clash or others.
 The limitation of arcserve UDP's feature, can not get the result via PowerShell CLI.
 
 ### Can I run the scripts on PowerShell Core 6.0 or later?
+#### Products
+All
 #### Answer
 Yes you can. 
 But 'Write-EventLog' cmdlet is removed from PowerShell 6.0 or later, thus you must specify -NoLog2EventLog option.
