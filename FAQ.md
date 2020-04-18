@@ -5,7 +5,7 @@ arcserveUDPbackup.ps1
 You can get the result with arcserve UDP's feature.
 arcserve UDP can send e-mail error report of job clash or others.
 
-The limitation of the arcserve UDP's feature, can not get the result via PowerShell CLI.
+The limitation of arcserve UDP's feature, can not get the result via PowerShell CLI.
 
 ### Can I run the scripts on PowerShell Core 6.0 or later?
 #### Answer
