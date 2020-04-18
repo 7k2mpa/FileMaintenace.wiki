@@ -1,3 +1,10 @@
+### Can I get result of arcserve UDP backup job?
+#### Answer
+You can get the result with arcserve UDP's feature.
+arcserve UDP can send e-mail error report of job clash or others.
+
+The limitation of the arcserve UDP's feature, can not get the result via PowerShell CLI.
+
 ### Can I run the scripts on PowerShell Core 6.0 or later?
 #### Answer
 Yes you can. 
