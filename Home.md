@@ -3,3 +3,6 @@
 ## Quick Tutorials
  
 - [FileMaintenance.ps1](https://github.com/7k2mpa/FileMaintenace/wiki/FileMaintenance-Quick-Tutorials#filemaintenanceps1)
+
+
+- [Continue and OverRide option](https://github.com/7k2mpa/FileMaintenace/wiki/Continue-and--OverRide-option)
