@@ -1,4 +1,13 @@
-You can control copy and move action when files exist in the destination.
+### Summary
+
+You can control copy and move action with -OverRide and -Continue option when files exist in the destination.
+
+|options|Newer or Equal File|Older File|
+|----|----|----|
+|OverRide|Warning/No|Warning/Yes|
+|OverRideAsNormal|Warning/No|Normal/Yes|
+|OverRideForce|Warning/Yes|Warning/Yes|
+|OverRideForce&OverRideAsNormal|Normal/Yes|Normal/Yes|
 
 ### Detail
 
