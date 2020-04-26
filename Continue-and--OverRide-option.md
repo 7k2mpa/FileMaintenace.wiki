@@ -26,7 +26,7 @@ If you want to specify 'AsNormal' , specify -ContinueAsNormal or -OverRideAsNorm
 The script override files in the destination.
 Evenif a file in the destination is equal or newer than last write time of the source file, the script dose not output a Warning and return Normal exit code.
 
-#### Reminds
+### Reminds
 
 -OverRide(AsNormal,Force) is prior to -Continue(AsNormal)
 
