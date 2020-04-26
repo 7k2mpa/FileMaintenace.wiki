@@ -1,17 +1,21 @@
 You can control copy and move action when files exist in the destination.
 
+### Detail
+
 ##### Specify no option.
 
 If a file exist in the destination, the script output an Error and terminate and return Error exit code.
 
 ##### OverRide
 
-The script override files in the destination.
-If a file in the destination is equal or newer than last write time of the source file, the script output a Warning and return Warning exit code.
+If a file in the destination is equal or newer than last write time of the source file, the script dose not override and output a Warning and return Warning exit code.
+
+If a file in the destination is not equal or newer than last write time of the source file, the script override a file in the destination and output a Warning and return Warning exit code. 
+
 
 ##### Continue
 
-The script dose not override files in the destination and skip processing the source file and process next files.
+The script dose not override files in the destination and skip processing the source file and process next files and output a Warning and return Warning exit code.
 
 ##### AsNormal
 
@@ -23,8 +27,9 @@ If you want to specify 'AsNormal' , specify -ContinueAsNormal or -OverRideAsNorm
 
 ##### OverRideForce
 
-The script override files in the destination.
-Evenif a file in the destination is equal or newer than last write time of the source file, the script dose not output a Warning and return Normal exit code.
+Even if a file in the destination is equal or newer than last write time of the source file, the script override files in the destination and output a Warning and return Warning exit code.
+
+If a file in the destination is not equal or newer than last write time of the source file, the script override files in the destination and output a Warning and return Warning exit code.
 
 ### Reminds
 
