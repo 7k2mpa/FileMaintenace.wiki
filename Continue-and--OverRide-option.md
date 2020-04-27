@@ -11,6 +11,8 @@ You can control copy and move action with -OverRide and -Continue option when fi
 |OverRideForce|Warning/Yes|Warning/Yes|
 |OverRideForce&OverRideAsNormal|Normal/Yes|Normal/Yes|
 
+Legend [Return Code] / [OverRide File in the destination]
+
 ### Detail
 
 #### Specify no option.
