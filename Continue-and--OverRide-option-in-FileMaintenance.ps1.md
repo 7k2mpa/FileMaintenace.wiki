@@ -6,6 +6,7 @@ You can control copy and move action with -OverRide and -Continue option when fi
 |----|----|----|
 |Nothing|Error/No & Terminate|Error/No & Terminate|
 |Continue|Warning/No|Warning/No|
+|ContinueAsNormal|Normal/No|Normal/No|
 |OverRide|Warning/No|Warning/Yes|
 |OverRideAsNormal|Warning/No|Normal/Yes|
 |OverRideForce|Warning/Yes|Warning/Yes|
