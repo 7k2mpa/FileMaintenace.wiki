@@ -5,7 +5,7 @@ You can control copy and move action with -OverRide and -Continue option when fi
 |options|Newer or Equal File|Older File|
 |----|----|----|
 |Nothing|Error/No & Terminate|Error/No & Terminate|
-|Continue|Error/No|Error/No|
+|Continue|Warning/No|Warning/No|
 |OverRide|Warning/No|Warning/Yes|
 |OverRideAsNormal|Warning/No|Normal/Yes|
 |OverRideForce|Warning/Yes|Warning/Yes|
