@@ -2,7 +2,7 @@
 
 You can control copy and move action with -OverRide and -Continue option when files exist in the destination.
 
-|options|Newer or Equal File|Older File|
+|Option(s)|Newer or Equal File|Older File|
 |----|----|----|
 |Nothing|Error/No & Terminate|Error/No & Terminate|
 |Continue|Warning/No|Warning/No|
