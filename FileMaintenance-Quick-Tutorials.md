@@ -63,6 +63,32 @@ PS D:\FileMaintenace> .\FileMaintenance.ps1 -TargetFolder D:\TEST -PreAction Add
 FileMaintenance.ps1 has 3 action sections (-PreAction , -Action , -PostAction)
 And you can make complex file management. 
 
+### Differential Copy
+
+With -Verbose and -Confirm options, you can make differential copy safely.
+
+If a file in destination path(-MoveToFolder) exists already, this script prompts to override or not.
+
+With -Verbose option you can get Last Write Time and Size information of source and destination file, with the information you decide to override in the destination or not.
+
+
+```
+PS D:\FileMaintenace> .\FileMaintenance -TargetFolder .\TEST1 -Action Copy -MoveToFolder .\TEST2 -OverRideForce -Verbose -Confirm
+
+Information   EventID      2  --- Start processing [File] D:\FileMaintenace\TEST1\2.txt ---
+Information   EventID      1  destination folder of the file [D:\FileMaintenace\TESt2\] exists.
+Information   EventID      1  Check existence of D:\FileMaintenace\TESt2\2.txt
+Warning       EventID     10  Same name file [D:\FileMaintenace\TESt2\2.txt] exists already.
+VERBOSE: Destination LastWriteTime[04/26/2020 10:50:41] Size[0]
+VERBOSE: Source      LastWriteTime[04/26/2020 10:50:41] Size[0]
+Warning       EventID     10  A same name file exists in the destination already, but specified -OverRide[True] option, thus overrides the file in the destination [D:\FileMaintenace\TESt2\2.txt]
+確認
+この操作を実行しますか?
+対象 "項目: D:\FileMaintenace\TEST1\2.txt コピー先: D:\FileMaintenace\TESt2\2.txt" に対して操作 "ファイルのコピー" を実行しています。
+[Y] はい(Y) [A] すべて続行(A) [N] いいえ(N) [L] すべて無視(L) [S] 中断(S) [?] Help (default is "はい(Y)"): y
+Success       EventID     73  Successfully completed to [Copy] [D:\FileMaintenace\TEST1\2.txt] to [D:\FileMaintenace\TESt2\2.txt]
+```
+
 ## Wrapper.ps1
 If you make FileMaintenance.ps1 to process multiple folders, use Wrapper.ps1.
 
