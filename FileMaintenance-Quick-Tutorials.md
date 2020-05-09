@@ -3,11 +3,11 @@
 ## FileMaintenance.ps1
 
 ### Preparation
-Place FileMaintenance.ps1 and CommonFunctions.ps1 in the same folder that you want. 
+Place FileMaintenance.ps1 and CommonFunctions.ps1 in a same folder that you want. 
 
-Execute 'kickme_first.bat' with administrator privilege, and new event source 'Infra' is registed in Windows EventLog.
+Execute 'kickme_first.bat' with administrator privilege, and new event source 'Infra' is registered in Windows EventLog.
 
-Powershell 5.0 or later is required. If you run the scripts on the Windows Server 2008 , 2008R2 , 2012 ,2012R2 , install WMF(Windows Management Framework)5.0 or later. 
+PowerShell 5.0 or later is required. If you run the scripts on the Windows Server 2008 , 2008R2 , 2012 ,2012R2 , install WMF(Windows Management Framework)5.0 or later. 
 
 https://docs.microsoft.com/ja-jp/powershell/scripting/install/installing-windows-powershell?view=powershell-7#upgrading-existing-windows-powershell
   
@@ -20,9 +20,9 @@ PS D:\FileMaintenace> .\FileMaintenance.ps1 -TargetFolder D:\TEST -verbose
 
 Learn how to use -Action option. 
 
-At first you should add -WhatIf option.
-With -WhatIf option you could test option's usage safely.  
-With -WhatIf option all actions such as Delete or Copy etc, would be 'WhatIf' in the log.
+At first you should specify -WhatIf option.
+With -WhatIf option you can test option's usage safely.  
+With -WhatIf option all actions such as Delete or Copy etc, will be 'WhatIf' in the log.
 
 ```
 PS D:\FileMaintenace> .\FileMaintenance.ps1 -TargetFolder D:\TEST -Action Copy -MoveToFolder .\OldLogs  -WhatIf  
@@ -35,10 +35,10 @@ If you confirm all actions , remove -WhatIf option.
 PS D:\FileMaintenace> .\FileMaintenance.ps1 -TargetFolder D:\TEST -Action Delete
 ```
 
-Next, learn how to select files in the folders.
--Days and -RegularExpression options are useful creiteria.    
+Next, learn how to find files in the folders.
+-Days and -RegularExpression options are useful criteria.    
 
--Days option select files which match number of days elapsed.  
+-Days option find files which match number of days elapsed.  
 -RegularExpression option select files which match Regular Expression. In the sample it means "files ends with .txt extionsion" 
 
 ```
@@ -46,11 +46,11 @@ PS D:\FileMaintenace> .\FileMaintenance.ps1 -TargetFolder D:\TEST -Action Delete
 ```
 
 Try complex action with two action options -PreAction and -Action.  
-This sample have 2 actions.  
+This sample has 2 actions.  
 
--PreAction option manage file to compress or archive or add time stamp to filename.
-At -PreAction option , 'alert.log' is compressed and added time stamp. New File like 'alert_YYYYMMDD_HHMMSS.log.zip' is created and placed in 'D:\OLD'  
-Only -PreAction option accept multiple arguments , such as 'Compress,AddTimeStamp' , 'AddTimeStamp,MoveNewFile' 
+-PreAction option manages file to compress or archive or add time stamp to filename.
+With -PreAction option , 'alert.log' is compressed and added time stamp. New File like 'alert_YYYYMMDD_HHMMSS.log.zip' is created and placed in -MoveToFolder 'D:\OLD'  
+Only -PreAction option accepts multiple arguments , such as 'Compress,AddTimeStamp' , 'AddTimeStamp,MoveNewFile' 
  
 -Action option makes original 'alert.log' to clear null.
 
