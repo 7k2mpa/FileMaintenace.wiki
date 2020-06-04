@@ -8,13 +8,13 @@ D:\infra\script\FileMaintenance.ps1
 D:\infra\script\oldlogs\
 D:\infra\log\
 
-* Absolute path
+#### Absolute path
 
 Starting with drive letter and path strings.
 
 `PS> .\FileMaintenance.ps1 -TargetFolder D:\infra\log`
 
-* Relative path
+#### Relative path
 
 In the scripts specify relative path must start with dot, must not start with name of path or file.
 If you specify path in relative path format, the starting path is not current path but is path of the script placed.
@@ -30,7 +30,7 @@ Specify the path starting with dot.
 `PS> .\FileMaintenance.ps1 -TargetFolder .\oldlogs`
 
 
-* UNC path
+#### UNC path
 
 Starting with hostname and path strings.
 
