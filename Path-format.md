@@ -6,9 +6,9 @@ The scripts can accept 3 type path formats.
 
 Sample path
 
-`D:\infra\script\FileMaintenance.ps1`
-`D:\infra\script\oldlogs\`
-`D:\infra\log\`
+`D:\infra\script\FileMaintenance.ps1
+D:\infra\script\oldlogs\
+D:\infra\log\`
 
 #### Absolute path
 
