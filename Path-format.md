@@ -4,9 +4,11 @@ The scripts can accept 3 type path formats.
 * Relative path
 * UNC path
 
-D:\infra\script\FileMaintenance.ps1
-D:\infra\script\oldlogs\
-D:\infra\log\
+Sample path
+
+`D:\infra\script\FileMaintenance.ps1`
+`D:\infra\script\oldlogs\`
+`D:\infra\log\`
 
 #### Absolute path
 
@@ -22,10 +24,12 @@ If you specify path in relative path format, the starting path is not current pa
 `PS> .\FileMaintenance.ps1 -TargetFolder ..\log`
 
 You can not specify the path starting with a folder name.
+Do not
 
 `PS> .\FileMaintenance.ps1 -TargetFolder oldlogs`
 
 Specify the path starting with dot.
+Do
 
 `PS> .\FileMaintenance.ps1 -TargetFolder .\oldlogs`
 
