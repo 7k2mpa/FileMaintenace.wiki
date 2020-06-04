@@ -24,11 +24,13 @@ If you specify path in relative path format, the starting path is not current pa
 `PS> .\FileMaintenance.ps1 -TargetFolder ..\log`
 
 You can not specify the path starting with a folder name.
+
 Do not
 
 `PS> .\FileMaintenance.ps1 -TargetFolder oldlogs`
 
 Specify the path starting with dot.
+
 Do
 
 `PS> .\FileMaintenance.ps1 -TargetFolder .\oldlogs`
