@@ -6,6 +6,8 @@ The scripts can accept 3 type path formats.
 * Relative path
 * UNC path
 
+### Detail and samples
+
 Sample path
 
 D:\infra\script\FileMaintenance.ps1
