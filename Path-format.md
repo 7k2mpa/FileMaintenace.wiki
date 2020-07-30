@@ -1,3 +1,5 @@
+### Summary
+
 The scripts can accept 3 type path formats.
 
 * Absolute path
