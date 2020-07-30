@@ -6,7 +6,7 @@ The scripts have 3way for parameter specification.
 
 * Specify in Param section of the script
 * In execution, specify with arguments
-* Use common config file
+* Use common config file(above version 3.0)
 
 **[Use Common config file]** has the highest priority of the specification. And **[Specify in Param section of the script]** has the lowest.
 
