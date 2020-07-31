@@ -18,20 +18,17 @@ You can specify in Param section of the script with text editor.
 
 
 
-`FileMaintenance.ps1`
+```
+FileMaintenance.ps1
 
-`---snip---`
+---snip---
+Param(
+---snip---
 
-`Param(`
-
-`---snip---`
-
-`[Boolean]$Log2File = $TRUE ,`
-
-`[Switch]$NoLog2File ,`
-
-`[String]$LogPath = 'D:\log\log.txt',`
-
+[Boolean]$Log2File = $TRUE ,
+[Switch]$NoLog2File ,
+[String]$LogPath = 'D:\log\log.txt',
+```
 
 
 #### In execution, specify with arguments
@@ -48,30 +45,30 @@ PS D:\FileMaintenace> .\FileMaintenance.ps1 -TargetFolder .\TEST -Log2File $TRUE
 Write a common config file with text editor.
 
 
-`CommonConfig.ps1`
+```
+CommonConfig.ps1
 
-`---snip---`
-
-`[Boolean]$Log2File = $TRUE ,`
-
-`[String]$LogPath = 'D:\log\log.txt',`
-
-`---snip---`
+---snip---
+[Boolean]$Log2File = $TRUE ,
+[String]$LogPath = 'D:\log\log.txt',
+---snip---
+```
 
 Specify common config file path in Param section of the script.
 You can specify the file path in only relative file format. Can not specify in absolute or UNC path format.
 
-`FileMaintenance.ps1`
+```
+FileMaintenance.ps1
 
-`---snip---`
+---snip---
+Param(
 
-`Param(`
+---snip---
 
-`---snip---`
+[String]$CommonConfigPath = '.\CommonConfig.ps1' , #MUST specify with relative path format
 
-`[String]$CommonConfigPath = '.\CommonConfig.ps1' , #MUST specify with relative path format`
-
-`---snip---`
+---snip---
+```
 
 or Specify common config file path with arguments in executing the scripts.
 
