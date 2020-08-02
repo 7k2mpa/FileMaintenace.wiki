@@ -9,13 +9,11 @@ The scripts can accept 3 type path formats.
 ### Detail and samples
 
 Sample path
-
+```
 D:\infra\script\FileMaintenance.ps1
-
 D:\infra\script\oldlogs\
-
 D:\infra\log\
-
+```
 #### Absolute path
 
 Starting with drive letter and path strings.
