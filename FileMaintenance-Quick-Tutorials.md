@@ -12,7 +12,7 @@ PowerShell 5.0 or later is required. If you run the scripts on the Windows Serve
 https://docs.microsoft.com/ja-jp/powershell/scripting/install/installing-windows-powershell?view=powershell-7#upgrading-existing-windows-powershell
   
 ### Quick Start
-At first execute and select dummy folder for tutorials, you will get a list of files in the folder.  
+At first execute and select a dummy folder for tutorials, you will get a list of files in the folder.  
 
 ```
 PS D:\FileMaintenace> .\FileMaintenance.ps1 -TargetFolder D:\TEST -verbose
@@ -39,7 +39,7 @@ Next, learn how to find files in the folders.
 -Days and -RegularExpression options are useful criteria.    
 
 -Days option find files which match number of days elapsed.  
--RegularExpression option select files which match Regular Expression. In the sample it means "files ends with .txt extionsion" 
+-RegularExpression option select files which match Regular Expression. In the sample it means "files ends with .txt extension" 
 
 ```
 PS D:\FileMaintenace> .\FileMaintenance.ps1 -TargetFolder D:\TEST -Action Delete -Days 3 -RegularExpression '\.txt$'
