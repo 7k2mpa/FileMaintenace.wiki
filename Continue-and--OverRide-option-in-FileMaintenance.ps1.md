@@ -12,7 +12,7 @@ You can control copy and move action with -OverRide and -Continue option when fi
 |OverRideForce|Warning/Yes|Warning/Yes|
 |OverRideForce&OverRideAsNormal|Normal/Yes|Normal/Yes|
 
-Legend [Return Code] / [OverRide File in the destination]
+Legend [Return Code] / [OverRide a file in the destination]
 
 ### Detail
 
